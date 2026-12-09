@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "checkedAt": "2026-12-08T20:59:04.088Z",
+  "checkedAt": "2026-12-09T05:17:58.765Z",
   "currentDate": "2026-12-09",
   "days": {
     "2026-11-05": {
@@ -117376,11 +117376,466 @@
               }
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-09T05:17:58.765Z",
+          "matches": [
+            {
+              "id": 3073800,
+              "number": "周四001",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T01:45:00",
+              "home": "马赛",
+              "away": "塞尔塔",
+              "homeRank": "法甲3",
+              "awayRank": "西甲16",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 1.93,
+                "draw": 3.22,
+                "lose": 3.22
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4.05,
+                "draw": 3.6,
+                "lose": 1.63
+              },
+              "goals": {
+                "0": 12.5,
+                "1": 4.65,
+                "2": 3.25,
+                "3": 3.4,
+                "4": 5.4,
+                "5": 10,
+                "6": 22,
+                "7+": 37
+              },
+              "halfFull": {
+                "winWin": 3.25,
+                "winDraw": 15,
+                "winLose": 37,
+                "drawWin": 4.7,
+                "drawDraw": 4.95,
+                "drawLose": 7.3,
+                "loseWin": 22,
+                "loseDraw": 15,
+                "loseLose": 5.3
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073760,
+              "number": "周四002",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T01:45:00",
+              "home": "比亚韦",
+              "away": "水晶宫",
+              "homeRank": "波兰超7",
+              "awayRank": "英超20",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 4.7,
+                "draw": 3.98,
+                "lose": 1.48
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 2.2,
+                "draw": 3.4,
+                "lose": 2.56
+              },
+              "goals": {
+                "0": 19,
+                "1": 6.6,
+                "2": 3.75,
+                "3": 3.4,
+                "4": 4.5,
+                "5": 7.15,
+                "6": 13.5,
+                "7+": 19
+              },
+              "halfFull": {
+                "winWin": 7.5,
+                "winDraw": 16,
+                "winLose": 20,
+                "drawWin": 11,
+                "drawDraw": 7,
+                "drawLose": 4.4,
+                "loseWin": 42,
+                "loseDraw": 16,
+                "loseLose": 2.17
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3075299,
+              "number": "周四003",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T01:45:00",
+              "home": "安德莱",
+              "away": "霍芬海姆",
+              "homeRank": "比甲5",
+              "awayRank": "德甲15",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 2.47,
+                "draw": 3.55,
+                "lose": 2.21
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.49,
+                "draw": 4.2,
+                "lose": 4.35
+              },
+              "goals": {
+                "0": 24,
+                "1": 7.35,
+                "2": 4.25,
+                "3": 3.4,
+                "4": 4.25,
+                "5": 6.4,
+                "6": 11.5,
+                "7+": 14.5
+              },
+              "halfFull": {
+                "winWin": 4,
+                "winDraw": 13.5,
+                "winLose": 19,
+                "drawWin": 6.6,
+                "drawDraw": 6.45,
+                "drawLose": 5.75,
+                "loseWin": 22,
+                "loseDraw": 13.5,
+                "loseLose": 3.6
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073775,
+              "number": "周四004",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T01:45:00",
+              "home": "阿尔克马",
+              "away": "格风暴",
+              "homeRank": "荷甲5",
+              "awayRank": "奥甲5",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 1.25,
+                "draw": 4.9,
+                "lose": 7.4
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 1.85,
+                "draw": 3.7,
+                "lose": 3.05
+              },
+              "goals": {
+                "0": 24,
+                "1": 7.25,
+                "2": 4.4,
+                "3": 3.4,
+                "4": 4.2,
+                "5": 6.4,
+                "6": 11.5,
+                "7+": 14
+              },
+              "halfFull": {
+                "winWin": 1.73,
+                "winDraw": 20,
+                "winLose": 65,
+                "drawWin": 4,
+                "drawDraw": 8.75,
+                "drawLose": 16.5,
+                "loseWin": 19,
+                "loseDraw": 20,
+                "loseLose": 12
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073751,
+              "number": "周四006",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T04:00:00",
+              "home": "AC米兰",
+              "away": "桑德兰",
+              "homeRank": "意甲2",
+              "awayRank": "英超18",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 1.56,
+                "draw": 3.7,
+                "lose": 4.4
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 2.88,
+                "draw": 3.22,
+                "lose": 2.08
+              },
+              "goals": {
+                "0": 13.5,
+                "1": 5,
+                "2": 3.35,
+                "3": 3.4,
+                "4": 5.25,
+                "5": 9,
+                "6": 19,
+                "7+": 30
+              },
+              "halfFull": {
+                "winWin": 2.35,
+                "winDraw": 16,
+                "winLose": 45,
+                "drawWin": 4.2,
+                "drawDraw": 6,
+                "drawLose": 10,
+                "loseWin": 21,
+                "loseDraw": 16,
+                "loseLose": 7.75
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073763,
+              "number": "周四007",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T04:00:00",
+              "home": "里昂",
+              "away": "圣吉联合",
+              "homeRank": "法甲4",
+              "awayRank": "比甲1",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 2,
+                "draw": 3.4,
+                "lose": 2.9
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4.15,
+                "draw": 3.6,
+                "lose": 1.61
+              },
+              "goals": {
+                "0": 15,
+                "1": 5.3,
+                "2": 3.45,
+                "3": 3.4,
+                "4": 4.9,
+                "5": 8.5,
+                "6": 17,
+                "7+": 29
+              },
+              "halfFull": {
+                "winWin": 3.35,
+                "winDraw": 13.5,
+                "winLose": 28,
+                "drawWin": 5.1,
+                "drawDraw": 5.5,
+                "drawLose": 7.25,
+                "loseWin": 22,
+                "loseDraw": 13.5,
+                "loseLose": 4.75
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073741,
+              "number": "周四008",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T04:00:00",
+              "home": "勒沃库森",
+              "away": "贝西克塔",
+              "homeRank": "德甲3",
+              "awayRank": "土超3",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": 1.36,
+                "draw": 4.55,
+                "lose": 5.45
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 2.17,
+                "draw": 3.5,
+                "lose": 2.55
+              },
+              "goals": {
+                "0": 25,
+                "1": 7.5,
+                "2": 4.45,
+                "3": 3.4,
+                "4": 4.35,
+                "5": 6.25,
+                "6": 10.5,
+                "7+": 13
+              },
+              "halfFull": {
+                "winWin": 1.92,
+                "winDraw": 17,
+                "winLose": 48,
+                "drawWin": 4.25,
+                "drawDraw": 8.4,
+                "drawLose": 13,
+                "loseWin": 18,
+                "loseDraw": 17,
+                "loseLose": 9.25
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3075270,
+              "number": "周四009",
+              "league": "欧罗巴",
+              "kickoff": "2026-12-11T04:00:00",
+              "home": "伯恩茅斯",
+              "away": "比尔森",
+              "homeRank": "英超8",
+              "awayRank": "捷甲5",
+              "saleDate": "2026-12-10",
+              "spf": {
+                "win": null,
+                "draw": null,
+                "lose": null
+              },
+              "handicap": -2,
+              "rqspf": {
+                "win": 2.45,
+                "draw": 3.85,
+                "lose": 2.12
+              },
+              "goals": {
+                "0": 27,
+                "1": 7.75,
+                "2": 4.65,
+                "3": 3.55,
+                "4": 4.15,
+                "5": 6.25,
+                "6": 10,
+                "7+": 11
+              },
+              "halfFull": {
+                "winWin": 1.46,
+                "winDraw": 27,
+                "winLose": 100,
+                "drawWin": 3.9,
+                "drawDraw": 11,
+                "drawLose": 25,
+                "loseWin": 21.5,
+                "loseDraw": 27,
+                "loseLose": 19.5
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            }
+          ]
         }
       ],
       "latest": {
-        "checkedAt": "2026-12-06T19:25:13.145Z",
+        "checkedAt": "2026-12-09T05:17:58.765Z",
         "matches": [
+          {
+            "id": 3073800,
+            "number": "周四001",
+            "league": "欧罗巴",
+            "kickoff": "2026-12-11T01:45:00",
+            "home": "马赛",
+            "away": "塞尔塔",
+            "homeRank": "法甲3",
+            "awayRank": "西甲16",
+            "saleDate": "2026-12-10",
+            "spf": {
+              "win": 1.93,
+              "draw": 3.22,
+              "lose": 3.22
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 4.05,
+              "draw": 3.6,
+              "lose": 1.63
+            },
+            "goals": {
+              "0": 12.5,
+              "1": 4.65,
+              "2": 3.25,
+              "3": 3.4,
+              "4": 5.4,
+              "5": 10,
+              "6": 22,
+              "7+": 37
+            },
+            "halfFull": {
+              "winWin": 3.25,
+              "winDraw": 15,
+              "winLose": 37,
+              "drawWin": 4.7,
+              "drawDraw": 4.95,
+              "drawLose": 7.3,
+              "loseWin": 22,
+              "loseDraw": 15,
+              "loseLose": 5.3
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
           {
             "id": 3073760,
             "number": "周四002",
@@ -117388,40 +117843,40 @@
             "kickoff": "2026-12-11T01:45:00",
             "home": "比亚韦",
             "away": "水晶宫",
-            "homeRank": "波兰超9",
+            "homeRank": "波兰超7",
             "awayRank": "英超20",
             "saleDate": "2026-12-10",
             "spf": {
-              "win": 1.58,
-              "draw": 3.49,
-              "lose": 4.55
+              "win": 4.7,
+              "draw": 3.98,
+              "lose": 1.48
             },
-            "handicap": -1,
+            "handicap": 1,
             "rqspf": {
-              "win": 3.16,
-              "draw": 3.1,
-              "lose": 2
+              "win": 2.2,
+              "draw": 3.4,
+              "lose": 2.56
             },
             "goals": {
-              "0": 13,
-              "1": 5.25,
-              "2": 3.15,
-              "3": 3.25,
-              "4": 6.25,
-              "5": 9.3,
-              "6": 17,
-              "7+": 28
+              "0": 19,
+              "1": 6.6,
+              "2": 3.75,
+              "3": 3.4,
+              "4": 4.5,
+              "5": 7.15,
+              "6": 13.5,
+              "7+": 19
             },
             "halfFull": {
-              "winWin": 2.55,
-              "winDraw": 15.5,
-              "winLose": 31,
-              "drawWin": 3.8,
-              "drawDraw": 5.7,
-              "drawLose": 11,
-              "loseWin": 19,
-              "loseDraw": 15.5,
-              "loseLose": 8.4
+              "winWin": 7.5,
+              "winDraw": 16,
+              "winLose": 20,
+              "drawWin": 11,
+              "drawDraw": 7,
+              "drawLose": 4.4,
+              "loseWin": 42,
+              "loseDraw": 16,
+              "loseLose": 2.17
             },
             "single": {
               "spf": false,
@@ -117439,39 +117894,39 @@
             "home": "安德莱",
             "away": "霍芬海姆",
             "homeRank": "比甲5",
-            "awayRank": "德甲14",
+            "awayRank": "德甲15",
             "saleDate": "2026-12-10",
             "spf": {
-              "win": 1.2,
-              "draw": 5.4,
-              "lose": 8.25
+              "win": 2.47,
+              "draw": 3.55,
+              "lose": 2.21
             },
-            "handicap": -1,
+            "handicap": 1,
             "rqspf": {
-              "win": 1.83,
-              "draw": 3.35,
-              "lose": 3.4
+              "win": 1.49,
+              "draw": 4.2,
+              "lose": 4.35
             },
             "goals": {
-              "0": 22,
-              "1": 7.25,
-              "2": 4.6,
-              "3": 3.35,
-              "4": 4.15,
-              "5": 7,
-              "6": 10,
-              "7+": 14
+              "0": 24,
+              "1": 7.35,
+              "2": 4.25,
+              "3": 3.4,
+              "4": 4.25,
+              "5": 6.4,
+              "6": 11.5,
+              "7+": 14.5
             },
             "halfFull": {
-              "winWin": 1.65,
-              "winDraw": 20,
-              "winLose": 55,
-              "drawWin": 3.85,
-              "drawDraw": 9.25,
-              "drawLose": 20,
+              "winWin": 4,
+              "winDraw": 13.5,
+              "winLose": 19,
+              "drawWin": 6.6,
+              "drawDraw": 6.45,
+              "drawLose": 5.75,
               "loseWin": 22,
-              "loseDraw": 20,
-              "loseLose": 15
+              "loseDraw": 13.5,
+              "loseLose": 3.6
             },
             "single": {
               "spf": false,
@@ -117489,7 +117944,207 @@
             "home": "阿尔克马",
             "away": "格风暴",
             "homeRank": "荷甲5",
-            "awayRank": "奥甲6",
+            "awayRank": "奥甲5",
+            "saleDate": "2026-12-10",
+            "spf": {
+              "win": 1.25,
+              "draw": 4.9,
+              "lose": 7.4
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 1.85,
+              "draw": 3.7,
+              "lose": 3.05
+            },
+            "goals": {
+              "0": 24,
+              "1": 7.25,
+              "2": 4.4,
+              "3": 3.4,
+              "4": 4.2,
+              "5": 6.4,
+              "6": 11.5,
+              "7+": 14
+            },
+            "halfFull": {
+              "winWin": 1.73,
+              "winDraw": 20,
+              "winLose": 65,
+              "drawWin": 4,
+              "drawDraw": 8.75,
+              "drawLose": 16.5,
+              "loseWin": 19,
+              "loseDraw": 20,
+              "loseLose": 12
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3073751,
+            "number": "周四006",
+            "league": "欧罗巴",
+            "kickoff": "2026-12-11T04:00:00",
+            "home": "AC米兰",
+            "away": "桑德兰",
+            "homeRank": "意甲2",
+            "awayRank": "英超18",
+            "saleDate": "2026-12-10",
+            "spf": {
+              "win": 1.56,
+              "draw": 3.7,
+              "lose": 4.4
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 2.88,
+              "draw": 3.22,
+              "lose": 2.08
+            },
+            "goals": {
+              "0": 13.5,
+              "1": 5,
+              "2": 3.35,
+              "3": 3.4,
+              "4": 5.25,
+              "5": 9,
+              "6": 19,
+              "7+": 30
+            },
+            "halfFull": {
+              "winWin": 2.35,
+              "winDraw": 16,
+              "winLose": 45,
+              "drawWin": 4.2,
+              "drawDraw": 6,
+              "drawLose": 10,
+              "loseWin": 21,
+              "loseDraw": 16,
+              "loseLose": 7.75
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3073763,
+            "number": "周四007",
+            "league": "欧罗巴",
+            "kickoff": "2026-12-11T04:00:00",
+            "home": "里昂",
+            "away": "圣吉联合",
+            "homeRank": "法甲4",
+            "awayRank": "比甲1",
+            "saleDate": "2026-12-10",
+            "spf": {
+              "win": 2,
+              "draw": 3.4,
+              "lose": 2.9
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 4.15,
+              "draw": 3.6,
+              "lose": 1.61
+            },
+            "goals": {
+              "0": 15,
+              "1": 5.3,
+              "2": 3.45,
+              "3": 3.4,
+              "4": 4.9,
+              "5": 8.5,
+              "6": 17,
+              "7+": 29
+            },
+            "halfFull": {
+              "winWin": 3.35,
+              "winDraw": 13.5,
+              "winLose": 28,
+              "drawWin": 5.1,
+              "drawDraw": 5.5,
+              "drawLose": 7.25,
+              "loseWin": 22,
+              "loseDraw": 13.5,
+              "loseLose": 4.75
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3073741,
+            "number": "周四008",
+            "league": "欧罗巴",
+            "kickoff": "2026-12-11T04:00:00",
+            "home": "勒沃库森",
+            "away": "贝西克塔",
+            "homeRank": "德甲3",
+            "awayRank": "土超3",
+            "saleDate": "2026-12-10",
+            "spf": {
+              "win": 1.36,
+              "draw": 4.55,
+              "lose": 5.45
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 2.17,
+              "draw": 3.5,
+              "lose": 2.55
+            },
+            "goals": {
+              "0": 25,
+              "1": 7.5,
+              "2": 4.45,
+              "3": 3.4,
+              "4": 4.35,
+              "5": 6.25,
+              "6": 10.5,
+              "7+": 13
+            },
+            "halfFull": {
+              "winWin": 1.92,
+              "winDraw": 17,
+              "winLose": 48,
+              "drawWin": 4.25,
+              "drawDraw": 8.4,
+              "drawLose": 13,
+              "loseWin": 18,
+              "loseDraw": 17,
+              "loseLose": 9.25
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3075270,
+            "number": "周四009",
+            "league": "欧罗巴",
+            "kickoff": "2026-12-11T04:00:00",
+            "home": "伯恩茅斯",
+            "away": "比尔森",
+            "homeRank": "英超8",
+            "awayRank": "捷甲5",
             "saleDate": "2026-12-10",
             "spf": {
               "win": null,
@@ -117498,30 +118153,30 @@
             },
             "handicap": -2,
             "rqspf": {
-              "win": 1.65,
-              "draw": 3.92,
-              "lose": 3.6
+              "win": 2.45,
+              "draw": 3.85,
+              "lose": 2.12
             },
             "goals": {
-              "0": 45,
-              "1": 15,
-              "2": 7.4,
-              "3": 4.35,
-              "4": 3.7,
-              "5": 5.2,
-              "6": 6.8,
-              "7+": 5.25
+              "0": 27,
+              "1": 7.75,
+              "2": 4.65,
+              "3": 3.55,
+              "4": 4.15,
+              "5": 6.25,
+              "6": 10,
+              "7+": 11
             },
             "halfFull": {
-              "winWin": 1.22,
-              "winDraw": 31,
-              "winLose": 80,
-              "drawWin": 4.7,
-              "drawDraw": 20,
-              "drawLose": 50,
-              "loseWin": 21,
-              "loseDraw": 31,
-              "loseLose": 36
+              "winWin": 1.46,
+              "winDraw": 27,
+              "winLose": 100,
+              "drawWin": 3.9,
+              "drawDraw": 11,
+              "drawLose": 25,
+              "loseWin": 21.5,
+              "loseDraw": 27,
+              "loseLose": 19.5
             },
             "single": {
               "spf": false,
@@ -120321,11 +120976,566 @@
               }
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-09T05:17:58.765Z",
+          "matches": [
+            {
+              "id": 3119696,
+              "number": "周三001",
+              "league": "杯赛",
+              "kickoff": "2026-12-10T01:00:00",
+              "home": "帕梅拉斯",
+              "away": "托卢卡",
+              "homeRank": "巴圣锦标3",
+              "awayRank": "墨西联秋5",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 1.87,
+                "draw": 3.15,
+                "lose": 3.48
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4,
+                "draw": 3.32,
+                "lose": 1.7
+              },
+              "goals": {
+                "0": 11,
+                "1": 4.75,
+                "2": 3.05,
+                "3": 3.5,
+                "4": 5.6,
+                "5": 10.5,
+                "6": 24,
+                "7+": 42
+              },
+              "halfFull": {
+                "winWin": 3.2,
+                "winDraw": 16,
+                "winLose": 35,
+                "drawWin": 4.5,
+                "drawDraw": 4.6,
+                "drawLose": 7.5,
+                "loseWin": 24,
+                "loseDraw": 16,
+                "loseLose": 5.75
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073161,
+              "number": "周三002",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T01:45:00",
+              "home": "贝蒂斯",
+              "away": "科莫",
+              "homeRank": "西甲4",
+              "awayRank": "意甲5",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 2.48,
+                "draw": 3.6,
+                "lose": 2.18
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.49,
+                "draw": 4.05,
+                "lose": 4.52
+              },
+              "goals": {
+                "0": 22,
+                "1": 7.5,
+                "2": 4.4,
+                "3": 3.45,
+                "4": 4.3,
+                "5": 6.5,
+                "6": 10.5,
+                "7+": 13
+              },
+              "halfFull": {
+                "winWin": 4.5,
+                "winDraw": 13,
+                "winLose": 19,
+                "drawWin": 6.5,
+                "drawDraw": 6.5,
+                "drawLose": 5.7,
+                "loseWin": 21,
+                "loseDraw": 13,
+                "loseLose": 3.4
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008389,
+              "number": "周三003",
+              "league": "英冠",
+              "kickoff": "2026-12-10T03:45:00",
+              "home": "林肯城",
+              "away": "斯托克城",
+              "homeRank": "21",
+              "awayRank": "4",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 3.24,
+                "draw": 3.2,
+                "lose": 1.93
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.64,
+                "draw": 3.42,
+                "lose": 4.21
+              },
+              "goals": {
+                "0": 10,
+                "1": 4.35,
+                "2": 3.2,
+                "3": 3.5,
+                "4": 5.9,
+                "5": 12.5,
+                "6": 22,
+                "7+": 32
+              },
+              "halfFull": {
+                "winWin": 5.4,
+                "winDraw": 14,
+                "winLose": 26,
+                "drawWin": 7.3,
+                "drawDraw": 4.7,
+                "drawLose": 4.9,
+                "loseWin": 32,
+                "loseDraw": 14,
+                "loseLose": 3.3
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073108,
+              "number": "周三004",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "埃因霍温",
+              "away": "马竞",
+              "homeRank": "荷甲1",
+              "awayRank": "西甲3",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 3.65,
+                "draw": 4.1,
+                "lose": 1.61
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.95,
+                "draw": 3.5,
+                "lose": 2.93
+              },
+              "goals": {
+                "0": 27,
+                "1": 8.25,
+                "2": 4.5,
+                "3": 3.65,
+                "4": 4.3,
+                "5": 6,
+                "6": 9.5,
+                "7+": 10.5
+              },
+              "halfFull": {
+                "winWin": 5.9,
+                "winDraw": 14,
+                "winLose": 15,
+                "drawWin": 10,
+                "drawDraw": 7.5,
+                "drawLose": 5,
+                "loseWin": 25,
+                "loseDraw": 14,
+                "loseLose": 2.5
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073198,
+              "number": "周三005",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "LASK林茨",
+              "away": "费内巴切",
+              "homeRank": "奥甲3",
+              "awayRank": "土超5",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 2.76,
+                "draw": 3.65,
+                "lose": 1.99
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.6,
+                "draw": 3.82,
+                "lose": 3.95
+              },
+              "goals": {
+                "0": 23,
+                "1": 7.6,
+                "2": 4.45,
+                "3": 3.45,
+                "4": 4.3,
+                "5": 6.25,
+                "6": 10.5,
+                "7+": 13
+              },
+              "halfFull": {
+                "winWin": 4.4,
+                "winDraw": 13,
+                "winLose": 19,
+                "drawWin": 7.5,
+                "drawDraw": 6.5,
+                "drawLose": 5.6,
+                "loseWin": 24,
+                "loseDraw": 13,
+                "loseLose": 3.2
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073194,
+              "number": "周三006",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "朗斯",
+              "away": "博德闪耀",
+              "homeRank": "法甲11",
+              "awayRank": "挪超1",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 2.34,
+                "draw": 3.75,
+                "lose": 2.25
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4.75,
+                "draw": 4.35,
+                "lose": 1.43
+              },
+              "goals": {
+                "0": 28,
+                "1": 8.75,
+                "2": 4.9,
+                "3": 3.6,
+                "4": 4.15,
+                "5": 5.7,
+                "6": 9,
+                "7+": 10.5
+              },
+              "halfFull": {
+                "winWin": 3.7,
+                "winDraw": 13,
+                "winLose": 19,
+                "drawWin": 6.75,
+                "drawDraw": 7.3,
+                "drawLose": 6.25,
+                "loseWin": 20,
+                "loseDraw": 13,
+                "loseLose": 3.55
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073206,
+              "number": "周三007",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "斯图加特",
+              "away": "里尔",
+              "homeRank": "德甲12",
+              "awayRank": "法甲6",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 1.65,
+                "draw": 3.75,
+                "lose": 3.76
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 3.12,
+                "draw": 3.35,
+                "lose": 1.92
+              },
+              "goals": {
+                "0": 23,
+                "1": 7.5,
+                "2": 4.4,
+                "3": 3.5,
+                "4": 4.3,
+                "5": 6.25,
+                "6": 10.5,
+                "7+": 13
+              },
+              "halfFull": {
+                "winWin": 2.45,
+                "winDraw": 14,
+                "winLose": 29,
+                "drawWin": 4.75,
+                "drawDraw": 7,
+                "drawLose": 9.7,
+                "loseWin": 17,
+                "loseDraw": 14,
+                "loseLose": 6.5
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073117,
+              "number": "周三008",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "利物浦",
+              "away": "波尔图",
+              "homeRank": "英超3",
+              "awayRank": "葡超1",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 1.32,
+                "draw": 4.6,
+                "lose": 6.1
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 2.04,
+                "draw": 3.6,
+                "lose": 2.7
+              },
+              "goals": {
+                "0": 22,
+                "1": 7,
+                "2": 4.5,
+                "3": 3.2,
+                "4": 3.95,
+                "5": 7.1,
+                "6": 13,
+                "7+": 16.5
+              },
+              "halfFull": {
+                "winWin": 1.9,
+                "winDraw": 17,
+                "winLose": 35,
+                "drawWin": 4.2,
+                "drawDraw": 8,
+                "drawLose": 14,
+                "loseWin": 21,
+                "loseDraw": 17,
+                "loseLose": 10
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3073096,
+              "number": "周三009",
+              "league": "欧冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "多特蒙德",
+              "away": "国际米兰",
+              "homeRank": "德甲1",
+              "awayRank": "意甲4",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 2.42,
+                "draw": 3.52,
+                "lose": 2.26
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.46,
+                "draw": 4.22,
+                "lose": 4.6
+              },
+              "goals": {
+                "0": 27,
+                "1": 8.5,
+                "2": 4.7,
+                "3": 3.5,
+                "4": 4.15,
+                "5": 6.1,
+                "6": 9.5,
+                "7+": 11
+              },
+              "halfFull": {
+                "winWin": 4.1,
+                "winDraw": 13,
+                "winLose": 19,
+                "drawWin": 6.75,
+                "drawDraw": 7,
+                "drawLose": 6,
+                "loseWin": 21,
+                "loseDraw": 13,
+                "loseLose": 3.35
+              },
+              "single": {
+                "spf": true,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008391,
+              "number": "周三010",
+              "league": "英冠",
+              "kickoff": "2026-12-10T04:00:00",
+              "home": "南安普敦",
+              "away": "伯恩利",
+              "homeRank": "7",
+              "awayRank": "22",
+              "saleDate": "2026-12-09",
+              "spf": {
+                "win": 1.47,
+                "draw": 4.05,
+                "lose": 4.72
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 2.52,
+                "draw": 3.33,
+                "lose": 2.26
+              },
+              "goals": {
+                "0": 20,
+                "1": 7.2,
+                "2": 4.1,
+                "3": 3.45,
+                "4": 4.4,
+                "5": 6.65,
+                "6": 11.5,
+                "7+": 15
+              },
+              "halfFull": {
+                "winWin": 2.3,
+                "winDraw": 15,
+                "winLose": 36,
+                "drawWin": 4.25,
+                "drawDraw": 6.5,
+                "drawLose": 11,
+                "loseWin": 18,
+                "loseDraw": 15,
+                "loseLose": 8.15
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            }
+          ]
         }
       ],
       "latest": {
-        "checkedAt": "2026-12-08T20:59:04.088Z",
+        "checkedAt": "2026-12-09T05:17:58.765Z",
         "matches": [
+          {
+            "id": 3119696,
+            "number": "周三001",
+            "league": "杯赛",
+            "kickoff": "2026-12-10T01:00:00",
+            "home": "帕梅拉斯",
+            "away": "托卢卡",
+            "homeRank": "巴圣锦标3",
+            "awayRank": "墨西联秋5",
+            "saleDate": "2026-12-09",
+            "spf": {
+              "win": 1.87,
+              "draw": 3.15,
+              "lose": 3.48
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 4,
+              "draw": 3.32,
+              "lose": 1.7
+            },
+            "goals": {
+              "0": 11,
+              "1": 4.75,
+              "2": 3.05,
+              "3": 3.5,
+              "4": 5.6,
+              "5": 10.5,
+              "6": 24,
+              "7+": 42
+            },
+            "halfFull": {
+              "winWin": 3.2,
+              "winDraw": 16,
+              "winLose": 35,
+              "drawWin": 4.5,
+              "drawDraw": 4.6,
+              "drawLose": 7.5,
+              "loseWin": 24,
+              "loseDraw": 16,
+              "loseLose": 5.75
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
           {
             "id": 3073161,
             "number": "周三002",
@@ -120337,25 +121547,25 @@
             "awayRank": "意甲5",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 2.6,
+              "win": 2.48,
               "draw": 3.6,
-              "lose": 2.1
+              "lose": 2.18
             },
             "handicap": 1,
             "rqspf": {
-              "win": 1.52,
-              "draw": 4.1,
-              "lose": 4.2
+              "win": 1.49,
+              "draw": 4.05,
+              "lose": 4.52
             },
             "goals": {
               "0": 22,
               "1": 7.5,
               "2": 4.4,
               "3": 3.45,
-              "4": 4.2,
+              "4": 4.3,
               "5": 6.5,
               "6": 10.5,
-              "7+": 14
+              "7+": 13
             },
             "halfFull": {
               "winWin": 4.5,
@@ -120377,6 +121587,56 @@
             }
           },
           {
+            "id": 3008389,
+            "number": "周三003",
+            "league": "英冠",
+            "kickoff": "2026-12-10T03:45:00",
+            "home": "林肯城",
+            "away": "斯托克城",
+            "homeRank": "21",
+            "awayRank": "4",
+            "saleDate": "2026-12-09",
+            "spf": {
+              "win": 3.24,
+              "draw": 3.2,
+              "lose": 1.93
+            },
+            "handicap": 1,
+            "rqspf": {
+              "win": 1.64,
+              "draw": 3.42,
+              "lose": 4.21
+            },
+            "goals": {
+              "0": 10,
+              "1": 4.35,
+              "2": 3.2,
+              "3": 3.5,
+              "4": 5.9,
+              "5": 12.5,
+              "6": 22,
+              "7+": 32
+            },
+            "halfFull": {
+              "winWin": 5.4,
+              "winDraw": 14,
+              "winLose": 26,
+              "drawWin": 7.3,
+              "drawDraw": 4.7,
+              "drawLose": 4.9,
+              "loseWin": 32,
+              "loseDraw": 14,
+              "loseLose": 3.3
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
             "id": 3073108,
             "number": "周三004",
             "league": "欧冠",
@@ -120387,36 +121647,36 @@
             "awayRank": "西甲3",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 3.36,
-              "draw": 3.95,
-              "lose": 1.7
+              "win": 3.65,
+              "draw": 4.1,
+              "lose": 1.61
             },
             "handicap": 1,
             "rqspf": {
-              "win": 1.83,
-              "draw": 3.7,
-              "lose": 3.1
+              "win": 1.95,
+              "draw": 3.5,
+              "lose": 2.93
             },
             "goals": {
-              "0": 31,
-              "1": 9,
-              "2": 5,
+              "0": 27,
+              "1": 8.25,
+              "2": 4.5,
               "3": 3.65,
-              "4": 4.05,
-              "5": 5.7,
-              "6": 8.7,
-              "7+": 10
+              "4": 4.3,
+              "5": 6,
+              "6": 9.5,
+              "7+": 10.5
             },
             "halfFull": {
-              "winWin": 5.7,
-              "winDraw": 13,
-              "winLose": 16,
-              "drawWin": 9.5,
+              "winWin": 5.9,
+              "winDraw": 14,
+              "winLose": 15,
+              "drawWin": 10,
               "drawDraw": 7.5,
-              "drawLose": 5.2,
+              "drawLose": 5,
               "loseWin": 25,
-              "loseDraw": 13,
-              "loseLose": 2.55
+              "loseDraw": 14,
+              "loseLose": 2.5
             },
             "single": {
               "spf": false,
@@ -120443,19 +121703,19 @@
             },
             "handicap": 1,
             "rqspf": {
-              "win": 1.59,
-              "draw": 3.95,
-              "lose": 3.9
+              "win": 1.6,
+              "draw": 3.82,
+              "lose": 3.95
             },
             "goals": {
-              "0": 22,
-              "1": 7.25,
-              "2": 4.3,
+              "0": 23,
+              "1": 7.6,
+              "2": 4.45,
               "3": 3.45,
               "4": 4.3,
-              "5": 6.5,
-              "6": 11,
-              "7+": 14
+              "5": 6.25,
+              "6": 10.5,
+              "7+": 13
             },
             "halfFull": {
               "winWin": 4.4,
@@ -120487,15 +121747,15 @@
             "awayRank": "挪超1",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 2.3,
-              "draw": 3.7,
-              "lose": 2.3
+              "win": 2.34,
+              "draw": 3.75,
+              "lose": 2.25
             },
             "handicap": -1,
             "rqspf": {
-              "win": 4.5,
-              "draw": 4.5,
-              "lose": 1.44
+              "win": 4.75,
+              "draw": 4.35,
+              "lose": 1.43
             },
             "goals": {
               "0": 28,
@@ -120508,15 +121768,15 @@
               "7+": 10.5
             },
             "halfFull": {
-              "winWin": 3.6,
+              "winWin": 3.7,
               "winDraw": 13,
-              "winLose": 20,
-              "drawWin": 6.5,
+              "winLose": 19,
+              "drawWin": 6.75,
               "drawDraw": 7.3,
-              "drawLose": 6.5,
+              "drawLose": 6.25,
               "loseWin": 20,
               "loseDraw": 13,
-              "loseLose": 3.6
+              "loseLose": 3.55
             },
             "single": {
               "spf": false,
@@ -120537,15 +121797,15 @@
             "awayRank": "法甲6",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 1.62,
-              "draw": 3.9,
+              "win": 1.65,
+              "draw": 3.75,
               "lose": 3.76
             },
             "handicap": -1,
             "rqspf": {
-              "win": 2.8,
-              "draw": 3.65,
-              "lose": 1.97
+              "win": 3.12,
+              "draw": 3.35,
+              "lose": 1.92
             },
             "goals": {
               "0": 23,
@@ -120587,25 +121847,25 @@
             "awayRank": "葡超1",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 1.34,
-              "draw": 4.5,
-              "lose": 5.9
+              "win": 1.32,
+              "draw": 4.6,
+              "lose": 6.1
             },
             "handicap": -1,
             "rqspf": {
-              "win": 2.07,
-              "draw": 3.7,
-              "lose": 2.6
+              "win": 2.04,
+              "draw": 3.6,
+              "lose": 2.7
             },
             "goals": {
               "0": 22,
               "1": 7,
-              "2": 4.4,
-              "3": 3.45,
-              "4": 4.3,
-              "5": 6.5,
-              "6": 11,
-              "7+": 14
+              "2": 4.5,
+              "3": 3.2,
+              "4": 3.95,
+              "5": 7.1,
+              "6": 13,
+              "7+": 16.5
             },
             "halfFull": {
               "winWin": 1.9,
@@ -120637,23 +121897,23 @@
             "awayRank": "意甲4",
             "saleDate": "2026-12-09",
             "spf": {
-              "win": 2.4,
-              "draw": 3.7,
-              "lose": 2.21
+              "win": 2.42,
+              "draw": 3.52,
+              "lose": 2.26
             },
             "handicap": 1,
             "rqspf": {
-              "win": 1.49,
-              "draw": 4.25,
-              "lose": 4.3
+              "win": 1.46,
+              "draw": 4.22,
+              "lose": 4.6
             },
             "goals": {
               "0": 27,
               "1": 8.5,
-              "2": 4.8,
-              "3": 3.55,
+              "2": 4.7,
+              "3": 3.5,
               "4": 4.15,
-              "5": 5.8,
+              "5": 6.1,
               "6": 9.5,
               "7+": 11
             },
@@ -120670,6 +121930,56 @@
             },
             "single": {
               "spf": true,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008391,
+            "number": "周三010",
+            "league": "英冠",
+            "kickoff": "2026-12-10T04:00:00",
+            "home": "南安普敦",
+            "away": "伯恩利",
+            "homeRank": "7",
+            "awayRank": "22",
+            "saleDate": "2026-12-09",
+            "spf": {
+              "win": 1.47,
+              "draw": 4.05,
+              "lose": 4.72
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 2.52,
+              "draw": 3.33,
+              "lose": 2.26
+            },
+            "goals": {
+              "0": 20,
+              "1": 7.2,
+              "2": 4.1,
+              "3": 3.45,
+              "4": 4.4,
+              "5": 6.65,
+              "6": 11.5,
+              "7+": 15
+            },
+            "halfFull": {
+              "winWin": 2.3,
+              "winDraw": 15,
+              "winLose": 36,
+              "drawWin": 4.25,
+              "drawDraw": 6.5,
+              "drawLose": 11,
+              "loseWin": 18,
+              "loseDraw": 15,
+              "loseLose": 8.15
+            },
+            "single": {
+              "spf": false,
               "rqspf": false,
               "score": true,
               "goals": true,
