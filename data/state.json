@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "ready",
-  "checkedAt": "2026-12-22T23:55:30.256Z",
+  "checkedAt": "2026-12-23T03:49:26.643Z",
   "currentDate": "2026-12-22",
   "days": {
     "2026-11-19": {
@@ -111421,61 +111421,116 @@
               }
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-23T03:49:26.643Z",
+          "matches": [
+            {
+              "id": 3099692,
+              "number": "周二002",
+              "league": "意超杯",
+              "kickoff": "2026-12-23T04:00:00",
+              "home": "国际米兰",
+              "away": "拉齐奥",
+              "homeRank": "意甲2",
+              "awayRank": "意甲1",
+              "saleDate": "2026-12-22",
+              "spf": {
+                "win": 1.68,
+                "draw": 3.4,
+                "lose": 4
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 3.1,
+                "draw": 3.54,
+                "lose": 1.87
+              },
+              "goals": {
+                "0": 21,
+                "1": 8.15,
+                "2": 4.8,
+                "3": 3.8,
+                "4": 4.1,
+                "5": 6.25,
+                "6": 8.8,
+                "7+": 10.5
+              },
+              "halfFull": {
+                "winWin": 2.65,
+                "winDraw": 13,
+                "winLose": 21,
+                "drawWin": 4.4,
+                "drawDraw": 6.25,
+                "drawLose": 11,
+                "loseWin": 17,
+                "loseDraw": 13,
+                "loseLose": 7.25
+              },
+              "single": {
+                "spf": true,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3023565,
+              "number": "周二003",
+              "league": "葡超",
+              "kickoff": "2026-12-23T04:45:00",
+              "home": "里斯本",
+              "away": "埃斯托里",
+              "homeRank": "3",
+              "awayRank": "18",
+              "saleDate": "2026-12-22",
+              "spf": {
+                "win": 0,
+                "draw": 0,
+                "lose": 0
+              },
+              "handicap": -2,
+              "rqspf": {
+                "win": 2.13,
+                "draw": 3.5,
+                "lose": 2.6
+              },
+              "goals": {
+                "0": 32,
+                "1": 9.5,
+                "2": 5.35,
+                "3": 3.4,
+                "4": 3.85,
+                "5": 6.25,
+                "6": 9,
+                "7+": 9.5
+              },
+              "halfFull": {
+                "winWin": 1.4,
+                "winDraw": 25,
+                "winLose": 80,
+                "drawWin": 4.05,
+                "drawDraw": 13,
+                "drawLose": 31,
+                "loseWin": 20,
+                "loseDraw": 25,
+                "loseLose": 24
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            }
+          ]
         }
       ],
       "latest": {
-        "checkedAt": "2026-12-22T23:55:30.256Z",
+        "checkedAt": "2026-12-23T03:49:26.643Z",
         "matches": [
-          {
-            "id": 3023559,
-            "number": "周二001",
-            "league": "葡超",
-            "kickoff": "2026-12-23T02:45:00",
-            "home": "布拉加",
-            "away": "维塞乌",
-            "homeRank": "7",
-            "awayRank": "8",
-            "saleDate": "2026-12-22",
-            "spf": {
-              "win": 1.32,
-              "draw": 4.1,
-              "lose": 7.25
-            },
-            "handicap": -1,
-            "rqspf": {
-              "win": 2.26,
-              "draw": 3,
-              "lose": 2.75
-            },
-            "goals": {
-              "0": 17,
-              "1": 6.75,
-              "2": 4.25,
-              "3": 3.05,
-              "4": 4.35,
-              "5": 8.2,
-              "6": 13,
-              "7+": 18
-            },
-            "halfFull": {
-              "winWin": 1.94,
-              "winDraw": 17,
-              "winLose": 35,
-              "drawWin": 4,
-              "drawDraw": 7.5,
-              "drawLose": 16,
-              "loseWin": 20,
-              "loseDraw": 17,
-              "loseLose": 10.5
-            },
-            "single": {
-              "spf": false,
-              "rqspf": false,
-              "score": true,
-              "goals": true,
-              "halfFull": true
-            }
-          },
           {
             "id": 3099692,
             "number": "周二002",
