@@ -1,0 +1,94 @@
+{
+  "saleDate": "2026-12-31",
+  "capturedAt": "2026-12-30T21:30:19.920Z",
+  "beijingTime": "2026-12-31 05:30",
+  "source": "haoyun999 accessible lottery JSON mirror",
+  "sourceScope": "竞彩胜平负、竞彩让球、总进球数、半全场",
+  "snapshotCount": 1,
+  "asianMarket": {
+    "status": "not-verified-this-run",
+    "note": "自动快照仅记录可核对的竞彩数据；同公司亚洲盘、阵容和伤停由综合研究任务另行核验。"
+  },
+  "matches": [
+    {
+      "number": "周四001",
+      "home": "中央海岸",
+      "away": "墨尔本城",
+      "kickoff": "2026-12-31T16:00:00",
+      "spfOpen": {
+        "win": 4.3,
+        "draw": 3.7,
+        "lose": 1.57
+      },
+      "spfNow": {
+        "win": 4.3,
+        "draw": 3.7,
+        "lose": 1.57
+      },
+      "spfDelta": {
+        "win": 0,
+        "draw": 0,
+        "lose": 0
+      },
+      "handicap": 1,
+      "rqspfOpen": {
+        "win": 2.02,
+        "draw": 3.42,
+        "lose": 2.85
+      },
+      "rqspfNow": {
+        "win": 2.02,
+        "draw": 3.42,
+        "lose": 2.85
+      },
+      "rqspfDelta": {
+        "win": 0,
+        "draw": 0,
+        "lose": 0
+      },
+      "goals": {
+        "0": 14,
+        "1": 5.7,
+        "2": 3.75,
+        "3": 3.5,
+        "4": 4.9,
+        "5": 8.2,
+        "6": 13,
+        "7+": 19
+      },
+      "halfFullOpen": {
+        "winWin": 7.35,
+        "winDraw": 15,
+        "winLose": 20,
+        "drawWin": 10,
+        "drawDraw": 5.85,
+        "drawLose": 4.25,
+        "loseWin": 35,
+        "loseDraw": 15,
+        "loseLose": 2.5
+      },
+      "halfFullNow": {
+        "winWin": 7.35,
+        "winDraw": 15,
+        "winLose": 20,
+        "drawWin": 10,
+        "drawDraw": 5.85,
+        "drawLose": 4.25,
+        "loseWin": 35,
+        "loseDraw": 15,
+        "loseLose": 2.5
+      },
+      "halfFullDelta": {
+        "winWin": 0,
+        "winDraw": 0,
+        "winLose": 0,
+        "drawWin": 0,
+        "drawDraw": 0,
+        "drawLose": 0,
+        "loseWin": 0,
+        "loseDraw": 0,
+        "loseLose": 0
+      }
+    }
+  ]
+}
