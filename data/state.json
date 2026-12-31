@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "ready",
-  "checkedAt": "2026-12-31T01:50:40.004Z",
-  "currentDate": "2026-12-31",
+  "checkedAt": "2026-12-31T08:42:40.278Z",
+  "currentDate": "2027-01-01",
   "days": {
     "2026-11-26": {
       "date": "2026-11-26",
@@ -101791,10 +101791,65 @@
               }
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-31T08:42:40.278Z",
+          "matches": [
+            {
+              "id": 3041425,
+              "number": "周四001",
+              "league": "澳超",
+              "kickoff": "2026-12-31T16:00:00",
+              "home": "中央海岸",
+              "away": "墨尔本城",
+              "homeRank": "10",
+              "awayRank": "5",
+              "saleDate": "2026-12-31",
+              "spf": {
+                "win": 4.2,
+                "draw": 3.52,
+                "lose": 1.62
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.95,
+                "draw": 3.65,
+                "lose": 2.84
+              },
+              "goals": {
+                "0": 15,
+                "1": 6.25,
+                "2": 4.1,
+                "3": 3.5,
+                "4": 4.75,
+                "5": 7.5,
+                "6": 12,
+                "7+": 14
+              },
+              "halfFull": {
+                "winWin": 7.75,
+                "winDraw": 13,
+                "winLose": 16,
+                "drawWin": 11,
+                "drawDraw": 6.65,
+                "drawLose": 4.3,
+                "loseWin": 23,
+                "loseDraw": 13,
+                "loseLose": 2.55
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            }
+          ]
         }
       ],
       "latest": {
-        "checkedAt": "2026-12-31T01:50:40.004Z",
+        "checkedAt": "2026-12-31T08:42:40.278Z",
         "matches": [
           {
             "id": 3041425,
@@ -101807,36 +101862,36 @@
             "awayRank": "5",
             "saleDate": "2026-12-31",
             "spf": {
-              "win": 4.3,
-              "draw": 3.7,
-              "lose": 1.57
+              "win": 4.2,
+              "draw": 3.52,
+              "lose": 1.62
             },
             "handicap": 1,
             "rqspf": {
-              "win": 2.02,
-              "draw": 3.42,
-              "lose": 2.85
+              "win": 1.95,
+              "draw": 3.65,
+              "lose": 2.84
             },
             "goals": {
-              "0": 14,
-              "1": 5.7,
-              "2": 3.75,
+              "0": 15,
+              "1": 6.25,
+              "2": 4.1,
               "3": 3.5,
-              "4": 4.9,
-              "5": 8.2,
-              "6": 13,
-              "7+": 19
+              "4": 4.75,
+              "5": 7.5,
+              "6": 12,
+              "7+": 14
             },
             "halfFull": {
-              "winWin": 7.35,
-              "winDraw": 15,
-              "winLose": 20,
-              "drawWin": 10,
-              "drawDraw": 5.85,
-              "drawLose": 4.25,
-              "loseWin": 35,
-              "loseDraw": 15,
-              "loseLose": 2.5
+              "winWin": 7.75,
+              "winDraw": 13,
+              "winLose": 16,
+              "drawWin": 11,
+              "drawDraw": 6.65,
+              "drawLose": 4.3,
+              "loseWin": 23,
+              "loseDraw": 13,
+              "loseLose": 2.55
             },
             "single": {
               "spf": false,
@@ -101956,10 +102011,465 @@
               }
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-31T08:42:40.278Z",
+          "matches": [
+            {
+              "id": 3041427,
+              "number": "周五001",
+              "league": "澳超",
+              "kickoff": "2027-01-01T16:00:00",
+              "home": "西悉尼",
+              "away": "麦克阿瑟",
+              "homeRank": "2",
+              "awayRank": "4",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 1.47,
+                "draw": 4.27,
+                "lose": 4.45
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 2.4,
+                "draw": 3.55,
+                "lose": 2.27
+              },
+              "goals": {
+                "0": 24,
+                "1": 8,
+                "2": 4.65,
+                "3": 3.65,
+                "4": 4.35,
+                "5": 6,
+                "6": 9,
+                "7+": 11
+              },
+              "halfFull": {
+                "winWin": 2.15,
+                "winDraw": 15.5,
+                "winLose": 31,
+                "drawWin": 4.55,
+                "drawDraw": 7.5,
+                "drawLose": 11.5,
+                "loseWin": 17,
+                "loseDraw": 15.5,
+                "loseLose": 7.75
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008445,
+              "number": "周五002",
+              "league": "英冠",
+              "kickoff": "2027-01-01T20:30:00",
+              "home": "米尔沃尔",
+              "away": "伍尔弗",
+              "homeRank": "16",
+              "awayRank": "3",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 3.15,
+                "draw": 3.2,
+                "lose": 1.97
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.63,
+                "draw": 3.72,
+                "lose": 3.9
+              },
+              "goals": {
+                "0": 13,
+                "1": 5.4,
+                "2": 3.45,
+                "3": 3.45,
+                "4": 5,
+                "5": 9.2,
+                "6": 16,
+                "7+": 24
+              },
+              "halfFull": {
+                "winWin": 5.55,
+                "winDraw": 14,
+                "winLose": 25,
+                "drawWin": 7.1,
+                "drawDraw": 5.1,
+                "drawLose": 4.7,
+                "loseWin": 29,
+                "loseDraw": 14,
+                "loseLose": 3.25
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008440,
+              "number": "周五003",
+              "league": "英冠",
+              "kickoff": "2027-01-01T23:00:00",
+              "home": "伯明翰",
+              "away": "朴次茅斯",
+              "homeRank": "5",
+              "awayRank": "17",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 1.62,
+                "draw": 3.36,
+                "lose": 4.45
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 3,
+                "draw": 3.32,
+                "lose": 1.98
+              },
+              "goals": {
+                "0": 11,
+                "1": 4.7,
+                "2": 3.2,
+                "3": 3.65,
+                "4": 5.6,
+                "5": 10.5,
+                "6": 18,
+                "7+": 29
+              },
+              "halfFull": {
+                "winWin": 2.5,
+                "winDraw": 17,
+                "winLose": 38,
+                "drawWin": 4,
+                "drawDraw": 5.1,
+                "drawLose": 9.75,
+                "loseWin": 25,
+                "loseDraw": 17,
+                "loseLose": 8.2
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008447,
+              "number": "周五004",
+              "league": "英冠",
+              "kickoff": "2027-01-01T23:00:00",
+              "home": "沃特福德",
+              "away": "女王巡游",
+              "homeRank": "19",
+              "awayRank": "12",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 2.75,
+                "draw": 3.2,
+                "lose": 2.16
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.5,
+                "draw": 4,
+                "lose": 4.5
+              },
+              "goals": {
+                "0": 13,
+                "1": 5.4,
+                "2": 3.5,
+                "3": 3.45,
+                "4": 5,
+                "5": 9,
+                "6": 16,
+                "7+": 23
+              },
+              "halfFull": {
+                "winWin": 4.75,
+                "winDraw": 14,
+                "winLose": 25,
+                "drawWin": 6.5,
+                "drawDraw": 5,
+                "drawLose": 5.15,
+                "loseWin": 28,
+                "loseDraw": 14,
+                "loseLose": 3.6
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008448,
+              "number": "周五005",
+              "league": "英冠",
+              "kickoff": "2027-01-01T23:00:00",
+              "home": "西布罗姆",
+              "away": "斯托克城",
+              "homeRank": "4",
+              "awayRank": "2",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 1.96,
+                "draw": 3,
+                "lose": 3.38
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4.1,
+                "draw": 3.55,
+                "lose": 1.63
+              },
+              "goals": {
+                "0": 9,
+                "1": 4.4,
+                "2": 3.1,
+                "3": 3.7,
+                "4": 6.1,
+                "5": 12,
+                "6": 22,
+                "7+": 33
+              },
+              "halfFull": {
+                "winWin": 3.25,
+                "winDraw": 16,
+                "winLose": 38,
+                "drawWin": 4.45,
+                "drawDraw": 4.35,
+                "drawLose": 7.2,
+                "loseWin": 28,
+                "loseDraw": 16,
+                "loseLose": 6
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008451,
+              "number": "周五006",
+              "league": "英冠",
+              "kickoff": "2027-01-01T23:00:00",
+              "home": "雷克斯",
+              "away": "博尔顿",
+              "homeRank": "11",
+              "awayRank": "13",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 1.73,
+                "draw": 3.35,
+                "lose": 3.8
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 3.3,
+                "draw": 3.45,
+                "lose": 1.83
+              },
+              "goals": {
+                "0": 12,
+                "1": 4.85,
+                "2": 3.3,
+                "3": 3.5,
+                "4": 5.4,
+                "5": 10,
+                "6": 18,
+                "7+": 28
+              },
+              "halfFull": {
+                "winWin": 2.75,
+                "winDraw": 16,
+                "winLose": 38,
+                "drawWin": 4.25,
+                "drawDraw": 5,
+                "drawLose": 8.6,
+                "loseWin": 25,
+                "loseDraw": 16,
+                "loseLose": 6.75
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008443,
+              "number": "周五007",
+              "league": "英冠",
+              "kickoff": "2027-01-01T23:00:00",
+              "home": "德比郡",
+              "away": "布莱克本",
+              "homeRank": "21",
+              "awayRank": "14",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 2.1,
+                "draw": 3.06,
+                "lose": 2.97
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 4.45,
+                "draw": 3.72,
+                "lose": 1.55
+              },
+              "goals": {
+                "0": 10.5,
+                "1": 4.7,
+                "2": 3.1,
+                "3": 3.65,
+                "4": 5.7,
+                "5": 11,
+                "6": 20,
+                "7+": 30
+              },
+              "halfFull": {
+                "winWin": 3.4,
+                "winDraw": 15,
+                "winLose": 33,
+                "drawWin": 4.75,
+                "drawDraw": 4.5,
+                "drawLose": 7.25,
+                "loseWin": 27,
+                "loseDraw": 15,
+                "loseLose": 5.3
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3008442,
+              "number": "周五008",
+              "league": "英冠",
+              "kickoff": "2027-01-02T01:30:00",
+              "home": "伯恩利",
+              "away": "谢菲联",
+              "homeRank": "22",
+              "awayRank": "9",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 2.8,
+                "draw": 3.15,
+                "lose": 2.15
+              },
+              "handicap": 1,
+              "rqspf": {
+                "win": 1.52,
+                "draw": 3.9,
+                "lose": 4.45
+              },
+              "goals": {
+                "0": 12,
+                "1": 5.3,
+                "2": 3.45,
+                "3": 3.45,
+                "4": 5.1,
+                "5": 9.15,
+                "6": 17,
+                "7+": 26
+              },
+              "halfFull": {
+                "winWin": 4.8,
+                "winDraw": 14,
+                "winLose": 26,
+                "drawWin": 6.75,
+                "drawDraw": 4.95,
+                "drawLose": 5.05,
+                "loseWin": 29,
+                "loseDraw": 14,
+                "loseLose": 3.55
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            },
+            {
+              "id": 3004034,
+              "number": "周五009",
+              "league": "英超",
+              "kickoff": "2027-01-02T04:00:00",
+              "home": "利兹联",
+              "away": "埃弗顿",
+              "homeRank": "5",
+              "awayRank": "14",
+              "saleDate": "2027-01-01",
+              "spf": {
+                "win": 1.68,
+                "draw": 3.25,
+                "lose": 4.25
+              },
+              "handicap": -1,
+              "rqspf": {
+                "win": 3.35,
+                "draw": 3.25,
+                "lose": 1.88
+              },
+              "goals": {
+                "0": 10,
+                "1": 4.3,
+                "2": 3.2,
+                "3": 3.6,
+                "4": 6,
+                "5": 11.5,
+                "6": 22,
+                "7+": 32
+              },
+              "halfFull": {
+                "winWin": 2.75,
+                "winDraw": 15,
+                "winLose": 30,
+                "drawWin": 4.25,
+                "drawDraw": 5,
+                "drawLose": 9,
+                "loseWin": 22,
+                "loseDraw": 15,
+                "loseLose": 7.6
+              },
+              "single": {
+                "spf": false,
+                "rqspf": false,
+                "score": true,
+                "goals": true,
+                "halfFull": true
+              }
+            }
+          ]
         }
       ],
       "latest": {
-        "checkedAt": "2026-12-31T01:50:40.004Z",
+        "checkedAt": "2026-12-31T08:42:40.278Z",
         "matches": [
           {
             "id": 3041427,
@@ -101979,8 +102489,8 @@
             "handicap": -1,
             "rqspf": {
               "win": 2.4,
-              "draw": 3.65,
-              "lose": 2.23
+              "draw": 3.55,
+              "lose": 2.27
             },
             "goals": {
               "0": 24,
@@ -102002,6 +102512,356 @@
               "loseWin": 17,
               "loseDraw": 15.5,
               "loseLose": 7.75
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008445,
+            "number": "周五002",
+            "league": "英冠",
+            "kickoff": "2027-01-01T20:30:00",
+            "home": "米尔沃尔",
+            "away": "伍尔弗",
+            "homeRank": "16",
+            "awayRank": "3",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 3.15,
+              "draw": 3.2,
+              "lose": 1.97
+            },
+            "handicap": 1,
+            "rqspf": {
+              "win": 1.63,
+              "draw": 3.72,
+              "lose": 3.9
+            },
+            "goals": {
+              "0": 13,
+              "1": 5.4,
+              "2": 3.45,
+              "3": 3.45,
+              "4": 5,
+              "5": 9.2,
+              "6": 16,
+              "7+": 24
+            },
+            "halfFull": {
+              "winWin": 5.55,
+              "winDraw": 14,
+              "winLose": 25,
+              "drawWin": 7.1,
+              "drawDraw": 5.1,
+              "drawLose": 4.7,
+              "loseWin": 29,
+              "loseDraw": 14,
+              "loseLose": 3.25
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008440,
+            "number": "周五003",
+            "league": "英冠",
+            "kickoff": "2027-01-01T23:00:00",
+            "home": "伯明翰",
+            "away": "朴次茅斯",
+            "homeRank": "5",
+            "awayRank": "17",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 1.62,
+              "draw": 3.36,
+              "lose": 4.45
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 3,
+              "draw": 3.32,
+              "lose": 1.98
+            },
+            "goals": {
+              "0": 11,
+              "1": 4.7,
+              "2": 3.2,
+              "3": 3.65,
+              "4": 5.6,
+              "5": 10.5,
+              "6": 18,
+              "7+": 29
+            },
+            "halfFull": {
+              "winWin": 2.5,
+              "winDraw": 17,
+              "winLose": 38,
+              "drawWin": 4,
+              "drawDraw": 5.1,
+              "drawLose": 9.75,
+              "loseWin": 25,
+              "loseDraw": 17,
+              "loseLose": 8.2
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008447,
+            "number": "周五004",
+            "league": "英冠",
+            "kickoff": "2027-01-01T23:00:00",
+            "home": "沃特福德",
+            "away": "女王巡游",
+            "homeRank": "19",
+            "awayRank": "12",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 2.75,
+              "draw": 3.2,
+              "lose": 2.16
+            },
+            "handicap": 1,
+            "rqspf": {
+              "win": 1.5,
+              "draw": 4,
+              "lose": 4.5
+            },
+            "goals": {
+              "0": 13,
+              "1": 5.4,
+              "2": 3.5,
+              "3": 3.45,
+              "4": 5,
+              "5": 9,
+              "6": 16,
+              "7+": 23
+            },
+            "halfFull": {
+              "winWin": 4.75,
+              "winDraw": 14,
+              "winLose": 25,
+              "drawWin": 6.5,
+              "drawDraw": 5,
+              "drawLose": 5.15,
+              "loseWin": 28,
+              "loseDraw": 14,
+              "loseLose": 3.6
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008448,
+            "number": "周五005",
+            "league": "英冠",
+            "kickoff": "2027-01-01T23:00:00",
+            "home": "西布罗姆",
+            "away": "斯托克城",
+            "homeRank": "4",
+            "awayRank": "2",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 1.96,
+              "draw": 3,
+              "lose": 3.38
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 4.1,
+              "draw": 3.55,
+              "lose": 1.63
+            },
+            "goals": {
+              "0": 9,
+              "1": 4.4,
+              "2": 3.1,
+              "3": 3.7,
+              "4": 6.1,
+              "5": 12,
+              "6": 22,
+              "7+": 33
+            },
+            "halfFull": {
+              "winWin": 3.25,
+              "winDraw": 16,
+              "winLose": 38,
+              "drawWin": 4.45,
+              "drawDraw": 4.35,
+              "drawLose": 7.2,
+              "loseWin": 28,
+              "loseDraw": 16,
+              "loseLose": 6
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008451,
+            "number": "周五006",
+            "league": "英冠",
+            "kickoff": "2027-01-01T23:00:00",
+            "home": "雷克斯",
+            "away": "博尔顿",
+            "homeRank": "11",
+            "awayRank": "13",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 1.73,
+              "draw": 3.35,
+              "lose": 3.8
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 3.3,
+              "draw": 3.45,
+              "lose": 1.83
+            },
+            "goals": {
+              "0": 12,
+              "1": 4.85,
+              "2": 3.3,
+              "3": 3.5,
+              "4": 5.4,
+              "5": 10,
+              "6": 18,
+              "7+": 28
+            },
+            "halfFull": {
+              "winWin": 2.75,
+              "winDraw": 16,
+              "winLose": 38,
+              "drawWin": 4.25,
+              "drawDraw": 5,
+              "drawLose": 8.6,
+              "loseWin": 25,
+              "loseDraw": 16,
+              "loseLose": 6.75
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008443,
+            "number": "周五007",
+            "league": "英冠",
+            "kickoff": "2027-01-01T23:00:00",
+            "home": "德比郡",
+            "away": "布莱克本",
+            "homeRank": "21",
+            "awayRank": "14",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 2.1,
+              "draw": 3.06,
+              "lose": 2.97
+            },
+            "handicap": -1,
+            "rqspf": {
+              "win": 4.45,
+              "draw": 3.72,
+              "lose": 1.55
+            },
+            "goals": {
+              "0": 10.5,
+              "1": 4.7,
+              "2": 3.1,
+              "3": 3.65,
+              "4": 5.7,
+              "5": 11,
+              "6": 20,
+              "7+": 30
+            },
+            "halfFull": {
+              "winWin": 3.4,
+              "winDraw": 15,
+              "winLose": 33,
+              "drawWin": 4.75,
+              "drawDraw": 4.5,
+              "drawLose": 7.25,
+              "loseWin": 27,
+              "loseDraw": 15,
+              "loseLose": 5.3
+            },
+            "single": {
+              "spf": false,
+              "rqspf": false,
+              "score": true,
+              "goals": true,
+              "halfFull": true
+            }
+          },
+          {
+            "id": 3008442,
+            "number": "周五008",
+            "league": "英冠",
+            "kickoff": "2027-01-02T01:30:00",
+            "home": "伯恩利",
+            "away": "谢菲联",
+            "homeRank": "22",
+            "awayRank": "9",
+            "saleDate": "2027-01-01",
+            "spf": {
+              "win": 2.8,
+              "draw": 3.15,
+              "lose": 2.15
+            },
+            "handicap": 1,
+            "rqspf": {
+              "win": 1.52,
+              "draw": 3.9,
+              "lose": 4.45
+            },
+            "goals": {
+              "0": 12,
+              "1": 5.3,
+              "2": 3.45,
+              "3": 3.45,
+              "4": 5.1,
+              "5": 9.15,
+              "6": 17,
+              "7+": 26
+            },
+            "halfFull": {
+              "winWin": 4.8,
+              "winDraw": 14,
+              "winLose": 26,
+              "drawWin": 6.75,
+              "drawDraw": 4.95,
+              "drawLose": 5.05,
+              "loseWin": 29,
+              "loseDraw": 14,
+              "loseLose": 3.55
             },
             "single": {
               "spf": false,
